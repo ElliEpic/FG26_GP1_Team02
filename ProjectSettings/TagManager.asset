@@ -8,6 +8,7 @@ TagManager:
   - Ability Manager
   - Player1
   - Player2
+  - Structure
   layers:
   - Default
   - TransparentFX
