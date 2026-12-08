@@ -15,4 +15,5 @@ EditorBuildSettings:
     path: Assets/Scenes/HCS_Playground.unity
     guid: cf220aee30a3c504fad48b0b93f17ae5
   m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: dbb0f27d004d2304fb6d4df5b552de5c, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 77766eb6146e3b941bda978951ccac80, type: 3}

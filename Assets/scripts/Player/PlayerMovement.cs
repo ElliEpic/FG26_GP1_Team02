@@ -10,6 +10,7 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField, Min(0f)] private float flySpeed = 25f;
     [SerializeField, Min(1f)] private float gravityMultiplier = 6f;
     [SerializeField, Min(1f)] private float knockbackRecovery = 60f;
+    [SerializeField] private float collisionBounceBack = 1f;
 
     private Coroutine sabotageRoutine;
 
@@ -54,10 +55,24 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.CompareTag("Player"))
+        
+        if (!collision.gameObject.CompareTag("Player")) // Checks whether the other object, aka the other player, had the tag "Player" assigned to it
         {
-            
+            return; 
         }
+
+        if (body == null)
+        {
+            return;
+        }
+
+        Vector3 pushDirection = (transform.position - collision.transform.position).normalized;
+        if (body != null)
+        {
+            body.AddForce(pushDirection * collisionBounceBack, ForceMode.Impulse);
+        }
+        
+        body.AddForce(pushDirection * collisionBounceBack, ForceMode.Impulse);
     }
 
     public void Sabotage()
