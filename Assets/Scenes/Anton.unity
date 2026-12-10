@@ -38017,6 +38017,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinishPoint
   menusScript: {fileID: 2147346940}
+  winMusic: {fileID: 0}
 --- !u!1 &1851620504 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7317304765329479892, guid: 233f59d722757d645a1987644fefa0cf, type: 3}
@@ -45909,6 +45910,50 @@ PrefabInstance:
       propertyPath: m_Name
       value: Car Spawner
       objectReference: {fileID: 0}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: cars.Array.size
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1983353963044348, guid: c449676975cf89e43911e727fa4979bf, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1003003613285250, guid: 082457d07e1bcdf45bd3999d3d59f01b, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1534863658072534, guid: 702021bafca0716459a7eaa98c5fbbc8, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[3]'
+      value: 
+      objectReference: {fileID: 1617977084342476, guid: 5fcd0fcb7052ff248a0c9a2ba273a03d, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[4]'
+      value: 
+      objectReference: {fileID: 1206056622333874, guid: 7c34b4b55ee945744ac2ff7211b27780, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[5]'
+      value: 
+      objectReference: {fileID: 1966935116601304, guid: a155c7e77d6aab1498efd5819f75f6f6, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1137036956900724, guid: 8d86a8772c3074a4d9610134b892a097, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[7]'
+      value: 
+      objectReference: {fileID: 1192498884813250, guid: 0c8ef3edd5b41ba45bf651320c550881, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[8]'
+      value: 
+      objectReference: {fileID: 1303597567418188, guid: 757fdd43a238d5648accdd2c1e64a6ab, type: 3}
+    - target: {fileID: 4762539361101741871, guid: e9dec073b6c2bbc419e6b796958d4c93, type: 3}
+      propertyPath: 'cars.Array.data[9]'
+      value: 
+      objectReference: {fileID: 1473190172308762, guid: 2c73791fcb8dc6d46ad56d297506760e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

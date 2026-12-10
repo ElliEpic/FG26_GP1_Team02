@@ -68,11 +68,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7ec0b861a1ee68e4ea96d3769d1eb0bc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarSpawner
-  car: {fileID: 3775510217304899933, guid: 44d786098266f154e98b4410a78eff43, type: 3}
+  cars:
+  - {fileID: 1534863658072534, guid: 702021bafca0716459a7eaa98c5fbbc8, type: 3}
+  - {fileID: 1473190172308762, guid: 2c73791fcb8dc6d46ad56d297506760e, type: 3}
+  - {fileID: 1966935116601304, guid: a155c7e77d6aab1498efd5819f75f6f6, type: 3}
+  - {fileID: 1003003613285250, guid: 082457d07e1bcdf45bd3999d3d59f01b, type: 3}
+  - {fileID: 1192498884813250, guid: 0c8ef3edd5b41ba45bf651320c550881, type: 3}
+  - {fileID: 1303597567418188, guid: 757fdd43a238d5648accdd2c1e64a6ab, type: 3}
   xMax: {fileID: 5965018444644291682}
   xMin: {fileID: 5472693440739001958}
   ySpawnPosition: 14
   zSpawnPosition: 60
+  spawnInterval: 0.75
+  amountOfCars: 3
+  singleCarSpawn: 0
 --- !u!1 &5057447079267932755
 GameObject:
   m_ObjectHideFlags: 0

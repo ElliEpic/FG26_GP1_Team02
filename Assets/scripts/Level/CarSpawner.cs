@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class CarSpawner : MonoBehaviour
 {
-    [SerializeField] private GameObject car;
+    [SerializeField] private GameObject[] cars;
 
     [SerializeField] private Transform xMax;
     [SerializeField] private Transform xMin;
@@ -14,9 +14,9 @@ public class CarSpawner : MonoBehaviour
     [SerializeField] private float spawnInterval = 0.75f;
     [SerializeField] private int amountOfCars = 3;
     public bool singleCarSpawn = false;
-    
     private bool carsSpawned = false; // Flag to ensure cars are spawned only once when the player enters the trigger
-    
+    private Quaternion spawnRotation = Quaternion.Euler(0f, 180f, 0f);
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -50,7 +50,10 @@ public class CarSpawner : MonoBehaviour
         float xSpawnPosition = Random.Range(xMin.position.x, xMax.position.x);
         Vector3 spawnPosition = new Vector3(xSpawnPosition, ySpawnPosition, zSpawnPosition);
 
-        Instantiate(car, spawnPosition, Quaternion.identity);
+        int car = Random.Range(0, cars.Length);
+
+        Instantiate(cars[car], spawnPosition, spawnRotation);
+        AudioManager.Instance.PlayRandomPitchSFX("Car_Passing");
     }
     
     private IEnumerator SpawnCars()

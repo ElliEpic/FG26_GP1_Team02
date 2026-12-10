@@ -22,6 +22,7 @@ public class PlayerUnphased : MonoBehaviour
     {
         if (routine != null) StopCoroutine(routine);
         routine = StartCoroutine(Unphase());
+        AudioManager.Instance.PlaySFX("Invisible");
     }
 
     private IEnumerator Unphase()

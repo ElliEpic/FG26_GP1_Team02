@@ -12,7 +12,6 @@ GameObject:
   - component: {fileID: 3695781394513193495}
   - component: {fileID: 1490404302418878173}
   - component: {fileID: 7382782540567917985}
-  - component: {fileID: -4776963894894021758}
   m_Layer: 0
   m_Name: P_PROP_crate_cover_city
   m_TagString: Untagged
@@ -113,19 +112,3 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.90391046, y: 0.55212516, z: 0.94955784}
   m_Center: {x: -0.0038859248, y: -0.26151052, z: 0.016851962}
---- !u!114 &-4776963894894021758
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1129847846146391816}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9ad509bc30717441a5a71ec8ea4c2d7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Obstacles
-  invisibilityDuration: 1
-  invisibilityTimer: 2
-  pushBackStrength: 45
-  blinkInterval: 0.15

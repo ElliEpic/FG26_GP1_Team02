@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8720088825216483401}
   - component: {fileID: 5668942317569888236}
   - component: {fileID: 7586549182551178022}
-  - component: {fileID: 8317017099663735092}
+  - component: {fileID: 4110764498047238678}
   - component: {fileID: 4811365004045286447}
   m_Layer: 0
   m_Name: P_PROP_marketstall_city_03
@@ -92,8 +92,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &8317017099663735092
-MeshCollider:
+--- !u!65 &4110764498047238678
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -110,10 +110,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -5646937959889427908, guid: af318d8d0696f794ca56c3c24b0f068a, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 2.5431032, y: 2.9908853, z: 2.9411693}
+  m_Center: {x: -0.015079841, y: 1.4916208, z: -0.41131896}
 --- !u!114 &4811365004045286447
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -20,6 +20,7 @@ public class BirdStrike : MonoBehaviour
     private Quaternion spawnRotation = Quaternion.Euler(0f, 180f, 0f);
 
     private float nextSpawnY;
+    private float spawnChance = 0.2f; // Initially 20% chance, increases by 5% each time birds spawn
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -85,7 +86,7 @@ public class BirdStrike : MonoBehaviour
 
     private IEnumerator SpawnBirds()
     {
-        while (true) // 30% chance to spawn birds every 5 seconds
+        while (true) // spawnChance chance to spawn birds every 5 seconds
         {
             yield return new WaitForSeconds(5f);
 
@@ -95,15 +96,17 @@ public class BirdStrike : MonoBehaviour
             }
 
             float x = Random.Range(0f, 1f);
-            if (x >= 0f)
+            if (x <= spawnChance)
             {
-                nextSpawnY = Random.Range(10f, 60f);
+                nextSpawnY = Random.Range(10f, 40f);
 
                 birdStrikeWarning.SetActive(true);
                 yield return new WaitForSeconds(3f); // Wait for 3 seconds before spawning birds
                 birdStrikeWarning.SetActive(false);
 
                 Instantiate(birdFlock, GetSpawnPosition(nextSpawnY), spawnRotation);
+                AudioManager.Instance.PlaySFX("Pigeon_Attack");
+                spawnChance = Mathf.Clamp(spawnChance + 0.05f, 0f, 1f); // Increase spawn chance by 5% each time
                 yield return new WaitForSeconds(0.5f); // Slight delay between each bird spawn
             }
         }

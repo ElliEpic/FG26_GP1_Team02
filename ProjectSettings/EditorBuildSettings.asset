@@ -5,14 +5,14 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
-    path: Assets/Assets/Stylized Nature MegaKit/Scenes/L_Overview.unity
-    guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
+    path: Assets/Scenes/MainMenu_Emergency_Use_For_Tomorrow.unity
+    guid: 164fc2b6720474849a9bb45ab4f923c4
+  - enabled: 1
+    path: Assets/Scenes/Demos/Demo.unity
+    guid: 9faa35c47ed366b4daae362964c85440
+  - enabled: 0
     path: Assets/Scenes/MainMenu.unity
     guid: 34758fc8b45b67649a77d75aa16410e8
-  - enabled: 0
-    path: Assets/Scenes/HCS_Playground.unity
-    guid: cf220aee30a3c504fad48b0b93f17ae5
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 77766eb6146e3b941bda978951ccac80, type: 3}

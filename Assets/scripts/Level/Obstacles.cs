@@ -39,24 +39,22 @@ public class Obstacles : MonoBehaviour
             }
         }
     }
-
-    private void OnCollisionEnter(Collision collision)
+    
+    public void ApplyHit(PlayerMovement movement)
     {
-        PlayerMovement movement = collision.gameObject.GetComponent<PlayerMovement>();
-        
-
-       if (movement == null)
-        {
-            return;
-        }
-  
         _movement = movement;
         player = movement.gameObject;
         playerMesh = player.GetComponentInChildren<MeshRenderer>();
 
         Rigidbody body = player.GetComponent<Rigidbody>();
-        
-        body.AddForce(Vector3.left * (body.linearVelocity.x + pushBackStrength) * body.mass, ForceMode.Impulse);
+
+        body.AddForce(
+            Vector3.left *
+            (body.linearVelocity.x + pushBackStrength) *
+            body.mass,
+            ForceMode.Impulse
+        );
+        AudioManager.Instance.PlayRandomPitchSFX("Collision");
         StartImmunity();
     }
 

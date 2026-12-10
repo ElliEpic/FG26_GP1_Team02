@@ -4,7 +4,6 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(PlayerInput))]
 public class PlayerBoost : MonoBehaviour
 {
-    [SerializeField, Min(0)] private int boostsRemaining = 3;
     [SerializeField, Min(0f)] private float boostSpeed = 10f;
     [SerializeField, Min(0f)] private float boostDuration = 0.5f;
     [SerializeField, Min(0f)] private float cooldown = 5f;
@@ -40,21 +39,10 @@ public class PlayerBoost : MonoBehaviour
     
     private void Update()
     {
-        if (boostAction.WasPressedThisFrame() && boostsRemaining > 0 && Time.time >= nextBoostTime)
+        if (boostAction.WasPressedThisFrame() && Time.time >= nextBoostTime)
         {
-            boostsRemaining--;
             boostEndTime = Time.time + boostDuration;
             nextBoostTime = Time.time + cooldown;
         }
-    }
-
-    public void AddBoost()
-    {
-        boostsRemaining++;
-    }
-    
-    public int GetBoostCount()
-    {
-        return boostsRemaining;
     }
 }

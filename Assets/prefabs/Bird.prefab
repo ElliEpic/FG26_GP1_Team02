@@ -36444,7 +36444,6 @@ GameObject:
   - component: {fileID: 1010741669925760338}
   - component: {fileID: -6208133702075745237}
   - component: {fileID: -7324631254791111176}
-  - component: {fileID: -8676276981028231117}
   - component: {fileID: 7717374990516116142}
   - component: {fileID: 6380913260550611008}
   m_Layer: 8
@@ -36491,6 +36490,8 @@ MonoBehaviour:
   gravityMultiplier: 15
   knockbackRecovery: 60
   collisionBounceBack: 10
+  obstacleHitCooldown: 1
+  cooldownTime: 1
 --- !u!114 &-6558537459133731539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -36503,8 +36504,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b0027318a0c4394d91804347397847c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerBoost
-  boostsRemaining: 3
-  boostSpeed: 10
+  boostSpeed: 25
   boostDuration: 0.5
   cooldown: 5
 --- !u!114 &5655021549640596506
@@ -37707,7 +37707,7 @@ Rigidbody:
   m_IsKinematic: 0
   m_Interpolate: 1
   m_Constraints: 72
-  m_CollisionDetection: 0
+  m_CollisionDetection: 3
 --- !u!114 &-7324631254791111176
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -37738,22 +37738,6 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!114 &-8676276981028231117
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3230550168020325261}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4b0027318a0c4394d91804347397847c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerBoost
-  boostsRemaining: 3
-  boostSpeed: 999
-  boostDuration: 0.5
-  cooldown: 5
 --- !u!65 &7717374990516116142
 BoxCollider:
   m_ObjectHideFlags: 0

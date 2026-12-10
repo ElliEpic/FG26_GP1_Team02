@@ -8,7 +8,10 @@ public class PlayerSpawner : MonoBehaviour
     [SerializeField] private GameObject playerPrefab;
     [SerializeField] private Transform[] spawnPoints;
     [SerializeField, Range(1, 2)] private int maxPlayers = 2;
-
+    
+    [SerializeField] private Material player1Material;
+    [SerializeField] private Material player2Material;
+    
     [Header("Split Screen")]
     [SerializeField] private SplitScreenManager splitScreenManager;
     
@@ -78,6 +81,14 @@ public class PlayerSpawner : MonoBehaviour
 
         PlayerInput player = PlayerInput.Instantiate(playerPrefab, playerIndex: playerIndex, pairWithDevice: device);
 
+        Material material = playerIndex == 0 ? player1Material : player2Material;
+
+        player.GetComponent<Renderer>().sharedMaterial = material;
+        player.transform.Find("Head").GetComponent<Renderer>().sharedMaterial = material;
+        player.transform.Find("L_Wing").GetComponent<Renderer>().sharedMaterial = material;
+        player.transform.Find("R_Wing").GetComponent<Renderer>().sharedMaterial = material;
+        player.transform.Find("L_Wing/BendPoint/L_WingBend").GetComponent<Renderer>().sharedMaterial = material;
+        
         Rigidbody body = player.GetComponent<Rigidbody>();
         body.position = spawnPoints[playerIndex].position;
         player.gameObject.name = $"Player {playerIndex + 1}";

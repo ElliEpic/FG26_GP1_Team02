@@ -2,12 +2,14 @@ using NUnit.Framework;
 using TMPro;
 using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine.EventSystems;
 
 public class MenuManager : MonoBehaviour
 {
     [SerializeField] string sceneName;
     [SerializeField] Canvas mainMenu;
     [SerializeField] TMP_Dropdown resolutionDropDown;
+    [SerializeField] private GameObject settingsButton;
     private List<Resolution> resolutions = new List<Resolution>();
 
     void Start()
@@ -54,11 +56,15 @@ public class MenuManager : MonoBehaviour
         int resolutionIndex = PlayerPrefs.GetInt("resolution");
 
         SetResolution(resolutionIndex);
+        EventSystem.current.SetSelectedGameObject(null);
+        EventSystem.current.SetSelectedGameObject(resolutionDropDown.gameObject);
     }
 
     public void Back()
     {
         mainMenu.enabled = true;
+        EventSystem.current.SetSelectedGameObject(null);
+        EventSystem.current.SetSelectedGameObject(settingsButton);
     }
 
     public void Quit()

@@ -169,19 +169,91 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.size
-      value: 1
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.data[0].clip
       value: 
-      objectReference: {fileID: 8300000, guid: f738b30ab746a6e45bc4d1493b31c69d, type: 3}
+      objectReference: {fileID: 8300000, guid: f8644e60d6333d847b6d801e1ee3dc4c, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[1].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 14960b3295b322b4391e26dfa4539989, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[2].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: d3fa138350165254ea4b806f60172b7e, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[3].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 44d11b6e4ea88fc499cd3467d540000f, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[4].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: a4b8d385ecbd43d47abc528d2e384707, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[5].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 64cdf3140549c9c4e9a613c3a7b456e8, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[6].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: f000b3ab80363174e9e1af1ed568219c, type: 3}
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.data[0].volume
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[1].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[2].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[3].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[4].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[5].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[6].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.data[0].soundName
-      value: tm
+      value: Boost
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[1].soundName
+      value: Car_Passing
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[2].soundName
+      value: Collision
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[3].soundName
+      value: Pigeon_Attack
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[4].soundName
+      value: Invisible
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[5].soundName
+      value: Wing_Flap
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sfxList.Array.data[6].soundName
+      value: Explosion
       objectReference: {fileID: 0}
     - target: {fileID: 8686061465545533861, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: m_Name
@@ -236,7 +308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 57ff67235268cf349bdbf8d724c6739a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuManager
-  sceneName: HCS_Playground_v1 1
+  sceneName: Demo
   mainMenu: {fileID: 704596122}
   resolutionDropDown: {fileID: 760781299}
 --- !u!1 &316920506
@@ -387,6 +459,7 @@ GameObject:
   - component: {fileID: 435112517}
   - component: {fileID: 435112516}
   - component: {fileID: 435112515}
+  - component: {fileID: 435112518}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -468,6 +541,50 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &435112518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 435112514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &600531352
 GameObject:
   m_ObjectHideFlags: 0

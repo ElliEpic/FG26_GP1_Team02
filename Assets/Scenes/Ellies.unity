@@ -65793,7 +65793,7 @@ MonoBehaviour:
   player2Camera: {fileID: 424678040}
   canvas1: {fileID: 0}
   canvas2: {fileID: 0}
-  splitDistance: 120
+  splitDistance: 150
   mergeDistance: 115
   sharedOffset: {x: 0, y: 40, z: -80}
   followSpeed: 5
