@@ -192,6 +192,7 @@ GameObject:
   - component: {fileID: -6839837258190443977}
   - component: {fileID: -6222027160955755638}
   - component: {fileID: 5695983346287165351}
+  - component: {fileID: 4662625297035698579}
   m_Layer: 0
   m_Name: vz07_ purple
   m_TagString: Untagged
@@ -274,6 +275,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.24, y: 0.97, z: 2.02}
   m_Center: {x: 0, y: 0.45, z: -0.12}
+--- !u!114 &4662625297035698579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1206056622333874}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55f67a497e7388a4ca6d11ba0497bb48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Accessibility.AccessibilityTarget
+  player1Layer:
+    serializedVersion: 0
+    m_Bits: 257
+  player2Layer:
+    serializedVersion: 0
+    m_Bits: 513
+  obstacleLayer:
+    serializedVersion: 0
+    m_Bits: 3073
 --- !u!1 &1530459396360654
 GameObject:
   m_ObjectHideFlags: 0

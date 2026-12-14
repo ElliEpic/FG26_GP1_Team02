@@ -102,6 +102,7 @@ GameObject:
   - component: {fileID: -2658848641493494116}
   - component: {fileID: 3655011635091410369}
   - component: {fileID: -5000666005576771093}
+  - component: {fileID: -1900865617008717477}
   m_Layer: 0
   m_Name: vz07_ white
   m_TagString: Untagged
@@ -184,6 +185,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.24, y: 0.97, z: 2.02}
   m_Center: {x: 0, y: 0.45, z: -0.12}
+--- !u!114 &-1900865617008717477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1192498884813250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55f67a497e7388a4ca6d11ba0497bb48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Accessibility.AccessibilityTarget
+  player1Layer:
+    serializedVersion: 0
+    m_Bits: 257
+  player2Layer:
+    serializedVersion: 0
+    m_Bits: 513
+  obstacleLayer:
+    serializedVersion: 0
+    m_Bits: 3073
 --- !u!1 &1193462759086106
 GameObject:
   m_ObjectHideFlags: 0

@@ -38017,7 +38017,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinishPoint
   menusScript: {fileID: 2147346940}
-  winMusic: {fileID: 0}
 --- !u!1 &1851620504 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7317304765329479892, guid: 233f59d722757d645a1987644fefa0cf, type: 3}
@@ -38271,6 +38270,8 @@ MonoBehaviour:
   - {fileID: 658993842}
   - {fileID: 1492911552}
   maxPlayers: 2
+  player1Material: {fileID: 2100000, guid: 15a8439dc029f054b8f115b71d29c646, type: 2}
+  player2Material: {fileID: 2100000, guid: 2dbd489874467884f99d301c1c47726d, type: 2}
   splitScreenManager: {fileID: 63920860}
 --- !u!114 &1856754723
 MonoBehaviour:
@@ -45843,6 +45844,9 @@ MonoBehaviour:
   pauseMenu: {fileID: 696378990}
   winMenu: {fileID: 407288668}
   winnerText: {fileID: 100120132}
+  inputActions: {fileID: 0}
+  winMenuFirstButton: {fileID: 0}
+  mainMenuScene: MainMenu
 --- !u!4 &2147346941
 Transform:
   m_ObjectHideFlags: 0

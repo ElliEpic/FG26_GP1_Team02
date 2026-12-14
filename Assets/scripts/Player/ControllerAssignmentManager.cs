@@ -32,6 +32,7 @@ public class ControllerAssignmentManager : MonoBehaviour
         if (Instance == this)
         {
             buttonListener = InputSystem.onAnyButtonPress.Call(OnButtonPressed);
+            Debug.Log("button listener is active");
         }
     }
 
@@ -53,6 +54,7 @@ public class ControllerAssignmentManager : MonoBehaviour
     {
         if (!acceptingAssignments)
         {
+            Debug.Log("jfkenkfj");
             return;
         }
 
@@ -78,6 +80,7 @@ public class ControllerAssignmentManager : MonoBehaviour
         }
 
         Debug.Log(device.displayName + " | ID: " + device.deviceId + " | " + control.name);
+
 
         // TODO 1A: If this device equals either stored device, return.
         // TODO 1B: If Player1Device is null, assign device to it.
@@ -114,11 +117,26 @@ public class ControllerAssignmentManager : MonoBehaviour
             }
         }
 
-        if(Player2Device == null || Player2Device.added)
+        if (playerCount == 2)
         {
-            return false; 
+            if(Player2Device == null || !Player2Device.added)
+            {
+                return false; 
+            }
+
+            if (Player2Device == Player1Device)
+            {
+                return false; 
+            }
         }
+
+        SelectedPlayerCount = playerCount;
+
+        acceptingAssignments = false; 
         
+        Debug.Log(SelectedPlayerCount + " player(s)!");
+
+        return true; 
         
         // TODO 2A: Reject counts other than 1 or 2.
         // TODO 2B: Check Player1Device != null and Player1Device.added.
@@ -128,15 +146,22 @@ public class ControllerAssignmentManager : MonoBehaviour
         // TODO 2D: Validate P2 for two-player mode (connected, distinct).
         // TODO 2E: Only on success, store playerCount, set acceptingAssignments
         // false and return true. For failure return false and keep listening.
-        Debug.Log("TODO: Finish TryPrepareGame before loading the race.");
-        return false; // Safe starter: do not load an unprepared race.
+        //Debug.Log("TODO: Finish TryPrepareGame before loading the race.");
+        //return false; // Safe starter: do not load an unprepared race.
     }
     
     
-
     public void ResetAssignments()
     {
-        // TODO 7A: Clear both device references, reset count and allow assignments.
-        // Only call on return from gameplay, NOT when changing menu panels.
+        
+        Player1Device = null;
+        Player2Device = null;   
+        SelectedPlayerCount = 1;
+
+        acceptingAssignments = true;
+
+        Debug.Log("Controller assignments have been reset.");
     }
+        // TODO 7A: Clear both device references, reset count and allow assignments.
+        // Only call on return from gameplay, NOT when changing menu panels
 }

@@ -22,6 +22,7 @@ public class PlayerMovement : MonoBehaviour
 
     private float speedMultiplier;
     private float jumpMultiplier;
+    private float speedIncreaseMultiplier;
     private Rigidbody body;
     private InputAction flyAction;
     private PlayerBoost boost;
@@ -57,12 +58,13 @@ public class PlayerMovement : MonoBehaviour
 
         speedMultiplier = 1f;
         jumpMultiplier = 1f;
+        speedIncreaseMultiplier = 1f;
     }
 
     private void FixedUpdate()
     {
         Vector3 velocity = body.linearVelocity;
-        velocity.x = Mathf.MoveTowards(velocity.x, (moveSpeed + boost.GetSpeedBonus()) * speedMultiplier, knockbackRecovery * Time.fixedDeltaTime);
+        velocity.x = Mathf.MoveTowards(velocity.x, (moveSpeed + boost.GetSpeedBonus()) * speedMultiplier * speedIncreaseMultiplier, knockbackRecovery * Time.fixedDeltaTime);
         
         animator.SetBool("isFlight", flyAction.IsPressed());
         if (flyAction.IsPressed())
@@ -84,6 +86,12 @@ public class PlayerMovement : MonoBehaviour
             gravityMultiplier = 27.5f;
     }
 
+    private void Update()
+    {
+        // Increases players speed over time, resets when the player hits an obstacle.
+        speedIncreaseMultiplier = Mathf.Clamp(speedIncreaseMultiplier + Time.deltaTime * 0.1f, 1f, 5f);
+    }
+
     private bool IsGrounded()
     {
         float distance = collider.bounds.extents.y + groundCheckDistance;
@@ -98,6 +106,8 @@ public class PlayerMovement : MonoBehaviour
         {
             if (Time.time >= nextObstacleHitTime)
             {
+                speedIncreaseMultiplier = 1f;
+
                 // Block additional hits immediately, including this physics step.
                 nextObstacleHitTime = Time.time + obstacleHitCooldown;
                 obstacle.ApplyHit(this);
@@ -163,6 +173,8 @@ public class PlayerMovement : MonoBehaviour
         body.constraints |= RigidbodyConstraints.FreezePositionX | RigidbodyConstraints.FreezePositionY;
 
         yield return new WaitForSeconds(1.5f);
+
+        speedIncreaseMultiplier = 1f;
 
         body.constraints = previous;
 

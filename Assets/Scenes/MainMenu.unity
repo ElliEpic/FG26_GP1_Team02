@@ -172,6 +172,14 @@ PrefabInstance:
       value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sceneMusicList.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.data[0].clip
       value: 
       objectReference: {fileID: 8300000, guid: f8644e60d6333d847b6d801e1ee3dc4c, type: 3}
@@ -199,6 +207,18 @@ PrefabInstance:
       propertyPath: sfxList.Array.data[6].clip
       value: 
       objectReference: {fileID: 8300000, guid: f000b3ab80363174e9e1af1ed568219c, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[0].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: f738b30ab746a6e45bc4d1493b31c69d, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[1].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: 3895116a398f6a44d94b72dc9812f27c, type: 3}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[2].clip
+      value: 
+      objectReference: {fileID: 8300000, guid: c940ca1af910ba14e8e500f081496f09, type: 3}
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.data[0].volume
       value: 1
@@ -228,6 +248,18 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[0].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[1].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[2].volume
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.data[0].soundName
       value: Boost
       objectReference: {fileID: 0}
@@ -254,6 +286,34 @@ PrefabInstance:
     - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: sfxList.Array.data[6].soundName
       value: Explosion
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[0].musicName
+      value: Level_Music
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[1].musicName
+      value: Menu_Music
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: musicList.Array.data[2].musicName
+      value: Win_Music
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sceneMusicList.Array.data[0].loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sceneMusicList.Array.data[1].loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sceneMusicList.Array.data[0].musicName
+      value: Menu_Music
+      objectReference: {fileID: 0}
+    - target: {fileID: 4595139341494563198, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
+      propertyPath: sceneMusicList.Array.data[0].sceneName
+      value: MainMenu
       objectReference: {fileID: 0}
     - target: {fileID: 8686061465545533861, guid: 4e8d33257fd89d34aaeb3a7aea71fed2, type: 3}
       propertyPath: m_Name
@@ -311,6 +371,7 @@ MonoBehaviour:
   sceneName: Demo
   mainMenu: {fileID: 704596122}
   resolutionDropDown: {fileID: 760781299}
+  settingsButton: {fileID: 0}
 --- !u!1 &316920506
 GameObject:
   m_ObjectHideFlags: 0

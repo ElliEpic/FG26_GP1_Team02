@@ -16,7 +16,20 @@ public class Obstacles : MonoBehaviour
     
     private bool _isInvisible;
     private bool _isVisible = true;
-    
+
+    private void Awake()
+    {
+        foreach (Transform child in GetComponentsInChildren<Transform>(true)) // Assigns the "Obstacle" as the layer on the GameObject root and its children on runtime.
+        {
+            child.gameObject.layer = LayerMask.NameToLayer("Obstacle");
+        }
+        
+        foreach (MeshRenderer meshRenderer in GetComponentsInChildren<MeshRenderer>(true)) // Assigns the "Default" and "HC_Obstacle" as the rendering layer on the GameObjects root MeshRenderer and its children MeshRenderer on runtime.
+        {
+            meshRenderer.renderingLayerMask = RenderingLayerMask.GetMask("Default", "HC_Obstacle");
+        }
+    }
+
     private void Update()
     {
         // Invisibility timer

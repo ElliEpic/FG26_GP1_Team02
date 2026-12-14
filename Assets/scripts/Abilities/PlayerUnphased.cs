@@ -3,17 +3,18 @@ using System.Collections;
 
 public class PlayerUnphased : MonoBehaviour
 {
-    [SerializeField] private Renderer playerRenderer;
     [SerializeField] private Material transparentMaterial;
     [SerializeField] private float duration = 5f;
-
-    private Material originalMaterial;
+    
+    private MeshRenderer[] playerRenderers;
+    private Material[] originalMaterials;
     private Coroutine routine;
     private int normalLayer, unphasedLayer;
 
     void Awake()
     {
-        originalMaterial = playerRenderer.sharedMaterial;
+        playerRenderers = GetComponentsInChildren<MeshRenderer>(true);
+        originalMaterials = new Material[playerRenderers.Length];
         normalLayer = LayerMask.NameToLayer("Player");
         unphasedLayer = LayerMask.NameToLayer("UnphasedLayer");
     }
@@ -21,6 +22,13 @@ public class PlayerUnphased : MonoBehaviour
     public void Activate()
     {
         if (routine != null) StopCoroutine(routine);
+        else
+        {
+            for (int i = 0; i < playerRenderers.Length; i++)
+            {
+                originalMaterials[i] = playerRenderers[i].sharedMaterial;
+            }
+        }
         routine = StartCoroutine(Unphase());
         AudioManager.Instance.PlaySFX("Invisible");
     }
@@ -28,12 +36,18 @@ public class PlayerUnphased : MonoBehaviour
     private IEnumerator Unphase()
     {
         gameObject.layer = unphasedLayer;
-        playerRenderer.material = transparentMaterial;
+        foreach (MeshRenderer playerRenderer in playerRenderers)
+        {
+            playerRenderer.material = transparentMaterial;
+        }
 
         yield return new WaitForSeconds(duration);
 
         gameObject.layer = normalLayer;
-        playerRenderer.sharedMaterial = originalMaterial;
+        for (int i = 0; i < playerRenderers.Length; i++)
+        {
+            playerRenderers[i].sharedMaterial = originalMaterials[i];
+        }
         routine = null;
     }
 }

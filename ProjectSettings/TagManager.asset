@@ -9,6 +9,7 @@ TagManager:
   - Player1
   - Player2
   - Structure
+  - WinScreen
   layers:
   - Default
   - TransparentFX
@@ -55,4 +56,7 @@ TagManager:
   - Light Layer 5
   - Light Layer 6
   - Light Layer 7
+  - HC_Player1
+  - HC_Player2
+  - HC_Obstacle
   m_MigratedRenderPipelines: []

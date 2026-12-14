@@ -10,6 +10,8 @@ public class MenuManager : MonoBehaviour
     [SerializeField] Canvas mainMenu;
     [SerializeField] TMP_Dropdown resolutionDropDown;
     [SerializeField] private GameObject settingsButton;
+    [SerializeField] private GameObject playerButton; 
+    [SerializeField] Canvas playerCountMenu;
     private List<Resolution> resolutions = new List<Resolution>();
 
     void Start()
@@ -44,10 +46,11 @@ public class MenuManager : MonoBehaviour
         PlayerPrefs.SetInt("resolution", index);
     }
 
-    public void StartGame()
+   public void StartGame()
     {
         UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName);
-    }
+    } 
+   
 
     public void Settings()
     {
@@ -67,8 +70,18 @@ public class MenuManager : MonoBehaviour
         EventSystem.current.SetSelectedGameObject(settingsButton);
     }
 
+    public void PlayerSelection()
+    {
+        mainMenu.enabled = false;
+        playerCountMenu.enabled = true; 
+        EventSystem.current.SetSelectedGameObject(null);
+        EventSystem.current.SetSelectedGameObject(playerButton);
+    }
+
     public void Quit()
     {
         Application.Quit();
     }
+
+   
 }

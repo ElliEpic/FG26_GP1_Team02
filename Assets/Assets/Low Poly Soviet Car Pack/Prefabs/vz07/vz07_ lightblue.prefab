@@ -192,6 +192,7 @@ GameObject:
   - component: {fileID: -4434010494550989466}
   - component: {fileID: -3586534365141248729}
   - component: {fileID: 7657046293595100225}
+  - component: {fileID: 8142907505905138000}
   m_Layer: 0
   m_Name: vz07_ lightblue
   m_TagString: Untagged
@@ -274,6 +275,27 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.24, y: 0.97, z: 2.02}
   m_Center: {x: 0, y: 0.45, z: -0.12}
+--- !u!114 &8142907505905138000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1617977084342476}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55f67a497e7388a4ca6d11ba0497bb48, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Accessibility.AccessibilityTarget
+  player1Layer:
+    serializedVersion: 0
+    m_Bits: 257
+  player2Layer:
+    serializedVersion: 0
+    m_Bits: 513
+  obstacleLayer:
+    serializedVersion: 0
+    m_Bits: 3073
 --- !u!1 &1643041488616682
 GameObject:
   m_ObjectHideFlags: 0
