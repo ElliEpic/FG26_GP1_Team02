@@ -46,6 +46,21 @@ public class MenuManager : MonoBehaviour
         PlayerPrefs.SetInt("resolution", index);
     }
 
+    public void StartGameWithPlayerCount(int playerCount)
+    {
+        if (ControllerAssignmentManager.Instance == null)
+        {
+            return;
+        }
+
+        if (!ControllerAssignmentManager.Instance.TryPrepareGame(playerCount))
+        {
+            return;
+        }
+
+        StartGame();
+    }
+    
    public void StartGame()
     {
         UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName);
@@ -72,8 +87,9 @@ public class MenuManager : MonoBehaviour
 
     public void PlayerSelection()
     {
-        mainMenu.enabled = false;
-        playerCountMenu.enabled = true; 
+        mainMenu.gameObject.SetActive(false);
+        playerCountMenu.gameObject.SetActive(true);
+
         EventSystem.current.SetSelectedGameObject(null);
         EventSystem.current.SetSelectedGameObject(playerButton);
     }

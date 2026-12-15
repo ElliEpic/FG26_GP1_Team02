@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class RandomAbilitySpawner : MonoBehaviour
 {
-    [SerializeField] private GameObject ability;
+    [SerializeField] private GameObject[] abilities;
     [SerializeField] private GameObject abilitySpawnPoint;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -19,8 +19,8 @@ public class RandomAbilitySpawner : MonoBehaviour
 
     public void RollRandomAbility()
     {
-        // int randomIndex = Random.Range(0, abilities.Length);
-        GameObject selectedAbility = ability;
+        int randomIndex = Random.Range(0, abilities.Length);
+        GameObject selectedAbility = abilities[randomIndex];
         Instantiate(selectedAbility, abilitySpawnPoint.transform.position, Quaternion.identity);
     }
 }

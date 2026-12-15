@@ -1,6 +1,7 @@
-using System.Collections.Generic;
 using UnityEngine;
 
+
+[DefaultExecutionOrder(-1)] // Build level before other scripts with the default execution order call upon their Start().
 public class LevelChunkSpawner : MonoBehaviour
 { 
     [Header("Spawn Point of the first sections left edge")]

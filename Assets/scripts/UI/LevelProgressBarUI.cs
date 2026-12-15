@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,16 +5,22 @@ public class LevelProgressBarUI : MonoBehaviour
 {
     [SerializeField] private int playerIndex; // "0 = Player 1" | "1 = Player 2"
     [SerializeField] private Transform startPoint;
-    [SerializeField] private Transform finishPoint;
     [SerializeField] private UnityEngine.UI.Slider slider;
 
-    private Transform _player;
+    private Transform finishPoint;
+    private Transform player;
     
-    private void Awake()
+    private void Start()
     {
+        FinishPoint finish = FindAnyObjectByType<FinishPoint>();
+        if (finish != null)
+        {
+            finishPoint = finish.transform;
+        }
+
         if (startPoint == null || finishPoint == null || slider == null || slider.handleRect == null)
         {
-            Debug.Log("Assign start, finish, slider and its handle.", this);
+            Debug.Log("Assign start, slider and its handle. Ensure the scene has a object with FinishPoint script on it.", this);
             enabled = false;
             return;
         }
@@ -26,7 +31,7 @@ public class LevelProgressBarUI : MonoBehaviour
 
     private void Update()
     {
-        if (_player == null)
+        if (player == null)
         {
             PlayerInput input = PlayerInput.GetPlayerByIndex(playerIndex);
 
@@ -35,10 +40,10 @@ public class LevelProgressBarUI : MonoBehaviour
                 return;
             }
 
-            _player = input.transform;
+            player = input.transform;
             slider.handleRect.gameObject.SetActive(true);
         }
         
-        slider.value = Mathf.InverseLerp(startPoint.position.x, finishPoint.position.x, _player.position.x);
+        slider.value = Mathf.InverseLerp(startPoint.position.x, finishPoint.position.x, player.position.x);
     }
 }

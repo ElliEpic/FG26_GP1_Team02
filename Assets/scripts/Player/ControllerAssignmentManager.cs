@@ -54,29 +54,30 @@ public class ControllerAssignmentManager : MonoBehaviour
     {
         if (!acceptingAssignments)
         {
-            Debug.Log("jfkenkfj");
+            Debug.Log("Not accepting assignments.");
             return;
         }
 
         InputDevice device = control.device;
         if (!(device is Gamepad) && !(device is Keyboard))
         {
+            Debug.Log("Pressed mouse.");
             return;
         }
 
-        if (this == Instance)
+        if (device == Player1Device || device == Player2Device)
         {
-            return; 
+            return;
         }
 
         if (Player1Device == null)
         {
-            acceptingAssignments = true; 
+            Player1Device = device;
         }
 
         else if (Player2Device == null)
         {
-            acceptingAssignments = true; 
+            Player2Device = device;
         }
 
         Debug.Log(device.displayName + " | ID: " + device.deviceId + " | " + control.name);
@@ -98,9 +99,10 @@ public class ControllerAssignmentManager : MonoBehaviour
             return false; 
         }
 
-        if (Player1Device != null && Player1Device.added)
+        if (Player1Device == null || !Player1Device.added)
         {
-            return true; 
+            Debug.Log("Cannot start: P1 device missing / disconnected.");
+            return false;
         }
 
         if (Player2Device == null && playerCount == 2) 
@@ -121,11 +123,13 @@ public class ControllerAssignmentManager : MonoBehaviour
         {
             if(Player2Device == null || !Player2Device.added)
             {
+                Debug.Log($"Cannot start: P2 device missing or disconnected. Unity detects {Gamepad.all.Count} gamepads.");
                 return false; 
             }
 
             if (Player2Device == Player1Device)
             {
+                Debug.Log("Cannot start: P1 and P2 have the same device.");
                 return false; 
             }
         }
@@ -134,7 +138,7 @@ public class ControllerAssignmentManager : MonoBehaviour
 
         acceptingAssignments = false; 
         
-        Debug.Log(SelectedPlayerCount + " player(s)!");
+        Debug.Log(SelectedPlayerCount + " players!");
 
         return true; 
         
@@ -150,7 +154,6 @@ public class ControllerAssignmentManager : MonoBehaviour
         //return false; // Safe starter: do not load an unprepared race.
     }
     
-    
     public void ResetAssignments()
     {
         
@@ -162,6 +165,7 @@ public class ControllerAssignmentManager : MonoBehaviour
 
         Debug.Log("Controller assignments have been reset.");
     }
+    
         // TODO 7A: Clear both device references, reset count and allow assignments.
         // Only call on return from gameplay, NOT when changing menu panels
 }

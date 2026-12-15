@@ -1,8 +1,14 @@
+using System;
 using UnityEngine;
 
 public class FinishPoint : MonoBehaviour
 {
-    [SerializeField] private GameMenus menusScript;
+    private GameMenus menusScript;
+
+    private void Awake()
+    {
+        menusScript = FindObjectOfType<GameMenus>();
+    }
 
     private void OnTriggerEnter(Collider other)
     {

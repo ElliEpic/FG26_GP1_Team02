@@ -6,16 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MainMenu_Emergency_Use_For_Tomorrow.unity
+    path: Assets/Scenes/Old/MainMenu_Emergency_Use_For_Tomorrow.unity
     guid: 164fc2b6720474849a9bb45ab4f923c4
   - enabled: 1
-    path: Assets/Scenes/Demos/Demo.unity
+    path: Assets/Scenes/Old/Demos/Demo.unity
     guid: 9faa35c47ed366b4daae362964c85440
   - enabled: 1
-    path: Assets/Scenes/HCS_Copy.unity
+    path: Assets/Scenes/Old/HCS_Copy.unity
     guid: 270049a7f33cb184c8c8e179e916efe8
+  - enabled: 1
+    path: Assets/Scenes/Game.unity
+    guid: 77fe0d0ac0e58df40bfa1f55c70a7632
   - enabled: 0
-    path: Assets/Scenes/MainMenu.unity
+    path: Assets/Scenes/Old/MainMenu.unity
     guid: 34758fc8b45b67649a77d75aa16410e8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 77766eb6146e3b941bda978951ccac80, type: 3}
