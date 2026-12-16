@@ -284,7 +284,7 @@ Transform:
   m_GameObject: {fileID: 8686061465545533861}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 2397.6475, y: 26.10655, z: 112.71751}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -306,4 +306,52 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   musicSource: {fileID: 9026965445345278149}
   sfxSource: {fileID: 4122202965999640992}
-  sfxList: []
+  musicList:
+  - musicName: Level
+    clip: {fileID: 8300000, guid: f738b30ab746a6e45bc4d1493b31c69d, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - musicName: Main_Menu
+    clip: {fileID: 8300000, guid: 3895116a398f6a44d94b72dc9812f27c, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - musicName: Win_Music
+    clip: {fileID: 8300000, guid: c940ca1af910ba14e8e500f081496f09, type: 3}
+    volume: 1
+    defaultVolume: 0
+  sceneMusicList:
+  - sceneName: MainMenu
+    musicName: Main_Menu
+    loop: 1
+  - sceneName: Game
+    musicName: Level
+    loop: 1
+  sfxList:
+  - soundName: Boost
+    clip: {fileID: 8300000, guid: f8644e60d6333d847b6d801e1ee3dc4c, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - soundName: Car_Passing
+    clip: {fileID: 8300000, guid: 14960b3295b322b4391e26dfa4539989, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - soundName: Collision
+    clip: {fileID: 8300000, guid: d3fa138350165254ea4b806f60172b7e, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - soundName: Pigeon_Attack
+    clip: {fileID: 8300000, guid: 44d11b6e4ea88fc499cd3467d540000f, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - soundName: Invisible
+    clip: {fileID: 8300000, guid: a4b8d385ecbd43d47abc528d2e384707, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - soundName: Wing_Flap
+    clip: {fileID: 8300000, guid: 64cdf3140549c9c4e9a613c3a7b456e8, type: 3}
+    volume: 1
+    defaultVolume: 0
+  - soundName: Explosion
+    clip: {fileID: 8300000, guid: f000b3ab80363174e9e1af1ed568219c, type: 3}
+    volume: 1
+    defaultVolume: 0

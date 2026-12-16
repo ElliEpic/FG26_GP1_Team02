@@ -9,6 +9,7 @@ public class MenuManager : MonoBehaviour
     [SerializeField] string sceneName;
     [SerializeField] Canvas mainMenu;
     [SerializeField] TMP_Dropdown resolutionDropDown;
+    [SerializeField] TMP_Dropdown graphicsDropdown;
     [SerializeField] private GameObject settingsButton;
     [SerializeField] private GameObject playerButton; 
     [SerializeField] Canvas playerCountMenu;
@@ -18,6 +19,9 @@ public class MenuManager : MonoBehaviour
     {
         ResolutionDropDown();
         resolutionDropDown.onValueChanged.AddListener(SetResolution);
+
+        graphicsDropdown.SetValueWithoutNotify(QualitySettings.GetQualityLevel());
+        graphicsDropdown.onValueChanged.AddListener(index => QualitySettings.SetQualityLevel(index, true));
     }
     
     void ResolutionDropDown()
@@ -44,6 +48,15 @@ public class MenuManager : MonoBehaviour
         resolutionDropDown.value = index;
 
         PlayerPrefs.SetInt("resolution", index);
+    }
+
+    public void SetQuality(string levelName)
+    {
+        int index = System.Array.IndexOf(QualitySettings.names, levelName);
+        if (index >= 0)
+            QualitySettings.SetQualityLevel(index, true);
+        else
+            Debug.LogWarning("Balls");
     }
 
     public void StartGameWithPlayerCount(int playerCount)

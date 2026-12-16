@@ -98,7 +98,7 @@ MonoBehaviour:
     m_Bits: 513
   obstacleLayer:
     serializedVersion: 0
-    m_Bits: 3073
+    m_Bits: 1025
 --- !u!1001 &592412977182712678
 PrefabInstance:
   m_ObjectHideFlags: 0

@@ -115,7 +115,7 @@ MonoBehaviour:
     m_Bits: 513
   obstacleLayer:
     serializedVersion: 0
-    m_Bits: 3073
+    m_Bits: 1025
 --- !u!1 &1059301453507286
 GameObject:
   m_ObjectHideFlags: 0

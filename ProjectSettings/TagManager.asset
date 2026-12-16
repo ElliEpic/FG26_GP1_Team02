@@ -59,4 +59,5 @@ TagManager:
   - HC_Player1
   - HC_Player2
   - HC_Obstacle
+  - HC_Abilities
   m_MigratedRenderPipelines: []

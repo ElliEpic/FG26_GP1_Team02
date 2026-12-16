@@ -18,4 +18,6 @@ public class FinishPoint : MonoBehaviour
             AudioManager.Instance.PlayMusic("Win_Music", false);
         }
     }
+    
+    
 }

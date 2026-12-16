@@ -7,8 +7,11 @@ public class PlayerSpawner : MonoBehaviour
     [SerializeField] private GameObject playerPrefab;
     [SerializeField] private Transform[] spawnPoints;
     
-    [SerializeField] private Material player1Material;
-    [SerializeField] private Material player2Material;
+    [SerializeField] private Material player1MaterialBody;
+    [SerializeField] private Material player2MaterialBody;
+    
+    [SerializeField] private Material player1MaterialEye;
+    [SerializeField] private Material player2MaterialEye;
     
     [Header("Split Screen")]
     [SerializeField] private SplitScreenManager splitScreenManager;
@@ -53,13 +56,15 @@ public class PlayerSpawner : MonoBehaviour
 
         PlayerInput player = PlayerInput.Instantiate(playerPrefab, playerIndex: playerIndex, pairWithDevice: device);
 
-        Material material = playerIndex == 0 ? player1Material : player2Material;
+        Material materialBody = playerIndex == 0 ? player1MaterialBody : player2MaterialBody;
+        Material materialEye = playerIndex == 0 ? player1MaterialEye : player2MaterialEye;
 
-        player.GetComponent<Renderer>().sharedMaterial = material;
-        player.transform.Find("Head").GetComponent<Renderer>().sharedMaterial = material;
-        player.transform.Find("L_Wing").GetComponent<Renderer>().sharedMaterial = material;
-        player.transform.Find("R_Wing").GetComponent<Renderer>().sharedMaterial = material;
-        player.transform.Find("L_Wing/BendPoint/L_WingBend").GetComponent<Renderer>().sharedMaterial = material;
+        player.GetComponent<Renderer>().sharedMaterial = materialBody;
+        player.transform.Find("Head").GetComponent<Renderer>().sharedMaterial = materialBody;
+        player.transform.Find("L_Wing").GetComponent<Renderer>().sharedMaterial = materialBody;
+        player.transform.Find("R_Wing").GetComponent<Renderer>().sharedMaterial = materialBody;
+        player.transform.Find("L_Wing/BendPoint/L_WingBend").GetComponent<Renderer>().sharedMaterial = materialBody;
+        player.transform.Find("Head/L_Eye/Inner/InnerInner").GetComponent<Renderer>().sharedMaterial = materialEye;
         
         Rigidbody body = player.GetComponent<Rigidbody>();
         body.position = spawnPoints[playerIndex].position;

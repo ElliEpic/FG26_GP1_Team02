@@ -54,7 +54,7 @@ public class ControllerAssignmentManager : MonoBehaviour
     {
         if (!acceptingAssignments)
         {
-            Debug.Log("Not accepting assignments.");
+            
             return;
         }
 

@@ -85,7 +85,8 @@ MonoBehaviour:
   - {fileID: 2399940403577997837}
   - {fileID: -3039019130265094147}
   - {fileID: -3898506339461812050}
-  m_RendererFeatureMap: ad6b866f10d7b46cc9acdab3fcb487ae919c52cc8715b66f0dca5fe5144d4e21fdb7eed2333cd3d5ae30c5b123b9e5c9l
+  - {fileID: 730225209500897402}
+  m_RendererFeatureMap: ad6b866f10d7b46cc9acdab3fcb487ae919c52cc8715b66f0dca5fe5144d4e21fdb7eed2333cd3d5ae30c5b123b9e5c97a10568af547220al
   xrSystemData: {fileID: 0}
   postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
   m_AssetVersion: 3
@@ -114,6 +115,24 @@ MonoBehaviour:
   m_AccurateGbufferNormals: 0
   m_IntermediateTextureMode: 0
   m_TileOnlyMode: 0
+--- !u!114 &730225209500897402
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2dfcebabf04d024399dd0c49f785547, type: 3}
+  m_Name: High Contrast Abilities
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Accessibility.HighContrastRenderer
+  m_Active: 1
+  highlightMaterial: {fileID: 2100000, guid: c1d80ad6b81ff4740a941c08ceb00060, type: 2}
+  renderingLayer:
+    serializedVersion: 0
+    m_Bits: 2048
+  renderQueue: 0
 --- !u!114 &2399940403577997837
 MonoBehaviour:
   m_ObjectHideFlags: 1

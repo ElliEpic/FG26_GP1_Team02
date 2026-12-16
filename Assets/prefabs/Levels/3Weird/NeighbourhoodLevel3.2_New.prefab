@@ -34242,7 +34242,6 @@ GameObject:
   - component: {fileID: 2282058844982371604}
   - component: {fileID: 2062930286059642159}
   - component: {fileID: 1374046165431471622}
-  - component: {fileID: 1095286258439457376}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -34322,27 +34321,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &1095286258439457376
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 226467005436070232}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &233900417638993704
 GameObject:
   m_ObjectHideFlags: 0
@@ -294182,6 +294160,8 @@ Transform:
   - {fileID: 4448189581334411342}
   - {fileID: 6436484321568907689}
   - {fileID: 893993168199363008}
+  - {fileID: 8103151928921032172}
+  - {fileID: 8061417500719210287}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2926753678780045765
@@ -577931,7 +577911,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (3)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -579708,7 +579689,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (53)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -579922,7 +579904,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (16)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -580527,7 +580510,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -580975,7 +580959,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (18)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -581053,7 +581038,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (32)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -581131,7 +581117,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (60)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -581774,7 +581761,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (22)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -583094,7 +583082,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (12)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -583651,7 +583640,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (56)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -584995,7 +584985,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (9)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -585275,7 +585266,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (25)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -585678,7 +585670,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (15)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -585756,7 +585749,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (7)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -586048,7 +586042,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (2)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -586286,7 +586281,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (21)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -586552,7 +586548,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (27)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -586630,7 +586627,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (34)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -586988,7 +586986,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (50)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -587128,7 +587127,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (59)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -588066,7 +588066,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (19)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -588733,7 +588734,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (35)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -591090,7 +591092,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (1)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -591929,6 +591932,68 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 70b73d17090cc624d957634eb97cc5e6, type: 3}
   m_PrefabInstance: {fileID: 4707560808160281238}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4720826675568822196
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5549050982962058163}
+    m_Modifications:
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 553.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 22.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.9085083
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4797644592173809339, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_Name
+      value: Ability Spawner
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+--- !u!4 &8103151928921032172 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+  m_PrefabInstance: {fileID: 4720826675568822196}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &4722242326650067605
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -591997,7 +592062,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (57)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -592075,7 +592141,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (11)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -592555,7 +592622,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (17)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -593010,7 +593078,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (40)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -593428,7 +593497,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (55)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -593646,7 +593716,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (10)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -593724,7 +593795,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (29)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -594173,7 +594245,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (37)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -594251,7 +594324,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (30)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -594621,7 +594695,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (48)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -595306,7 +595381,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (26)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -596077,7 +596153,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (8)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -597279,7 +597356,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (6)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -597794,7 +597872,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (5)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -598111,7 +598190,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (31)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -598583,6 +598663,68 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5942408880834752282, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
   m_PrefabInstance: {fileID: 6699072827194157291}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &6784809071696911735
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5549050982962058163}
+    m_Modifications:
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 131.66
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.9085083
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4797644592173809339, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+      propertyPath: m_Name
+      value: Ability Spawner (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+--- !u!4 &8061417500719210287 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3600508494730216024, guid: e8ed2af61554759439d0ffcc4778af22, type: 3}
+  m_PrefabInstance: {fileID: 6784809071696911735}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6815983452908558887
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -598922,7 +599064,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (20)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -599378,7 +599521,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (28)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -599456,7 +599600,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (14)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -599690,7 +599835,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (23)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -601934,7 +602080,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (4)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -602387,7 +602534,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (47)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -602618,7 +602766,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (49)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -603090,7 +603239,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (13)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -603390,7 +603540,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (24)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -604154,7 +604305,8 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_PROP_fence_city_02 (33)
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 357576956178759157, guid: c7cb55a5fbef17a49a5674afa780b4bb, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []

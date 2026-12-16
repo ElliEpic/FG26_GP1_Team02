@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.EventSystems;
+using UnityEngine.Video;
 
 public class GameMenus : MonoBehaviour
 {
@@ -15,6 +16,8 @@ public class GameMenus : MonoBehaviour
     [SerializeField] private GameObject winMenuFirstButton;
     
     [SerializeField] string mainMenuScene = "MainMenu";
+    
+    [SerializeField] private GameObject winCutscene;
     
     private bool paused = false;
     private bool gameOver = false;
@@ -53,12 +56,11 @@ public class GameMenus : MonoBehaviour
     public void GameOver(GameObject winningPlayer)
     {
         gameOver = true;
-        winMenu.SetActive(true);
         pauseMenu.SetActive(false);
-
-        EventSystem.current.SetSelectedGameObject(null);
-        EventSystem.current.SetSelectedGameObject(winMenuFirstButton);
-
+        
+        GameObject cutscene = Instantiate(winCutscene, transform.position, transform.rotation);
+        cutscene.GetComponentInChildren<VideoPlayer>().loopPointReached += EndReached;
+        
         PlayerInput player1 = PlayerInput.GetPlayerByIndex(0);
         PlayerInput player2 = PlayerInput.GetPlayerByIndex(1);
 
@@ -74,6 +76,14 @@ public class GameMenus : MonoBehaviour
         Time.timeScale = 0f;
     }
 
+    void EndReached(VideoPlayer vp)
+    {
+        winMenu.SetActive(true);
+        
+        EventSystem.current.SetSelectedGameObject(null);
+        EventSystem.current.SetSelectedGameObject(winMenuFirstButton);
+    }
+    
     public void ResumeGame()
     {
         paused = false;
