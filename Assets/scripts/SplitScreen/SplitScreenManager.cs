@@ -17,15 +17,15 @@ public class SplitScreenManager : MonoBehaviour
     [SerializeField] private Canvas canvas2;
 
     [Header("Switching distances")]
-    [SerializeField] private float splitDistance = 120f;
-    [SerializeField] private float mergeDistance = 115f;
+    [SerializeField] private float splitDistance = 100f;
+    [SerializeField] private float mergeDistance = 90f;
 
     [Header("Shared camera")]
-    [SerializeField] private Vector3 sharedOffset = new Vector3(0f, 38f, -75f);
+    [SerializeField] private Vector3 sharedOffset = new Vector3(12f, 0f, 5f);
     [SerializeField] private float followSpeed = 5f;
     
     [Header("Individual cameras")]
-    [SerializeField] private Vector3 individualOffset = new Vector3(0f, 38f, -75f);
+    [SerializeField] private Vector3 individualOffset = new Vector3(10f, 0f, 5f);
 
     [Header("Progress UI")]
     [SerializeField] private RectTransform progressBarGroup;
@@ -45,13 +45,19 @@ public class SplitScreenManager : MonoBehaviour
         player2Camera.rect = new Rect(0f, 0f, 1f, 0.5f);
 
         sharedCamera.transform.localPosition = GetSharedPosition();
-        SetSplit(false);
-        UpdateSplitVisuals(0f);
+        //SetSplit(false);
+        //UpdateSplitVisuals(0f);
+        
+        var controllerManager = ControllerAssignmentManager.Instance;
+        SetSplit(controllerManager != null && controllerManager.SelectedPlayerCount == 2);
+
+        _splitBlend = isSplit ? 1f : 0f;
+        UpdateSplitVisuals(_splitBlend);
     }
 
     private void LateUpdate()
     {
-        CheckSplitDistance();
+        //CheckSplitDistance();
         
         float blend = 1f - Mathf.Exp(-followSpeed * Time.deltaTime);
 

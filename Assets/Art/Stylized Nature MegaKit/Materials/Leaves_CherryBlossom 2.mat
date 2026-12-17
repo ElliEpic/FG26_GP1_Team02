@@ -48,8 +48,8 @@ Material:
     - _QueueOffset: 0
     - _SSS_Power: 1.63
     - _SSS_Radius: 2.39
-    - _Wind_Speed: 1
-    - _Wind_Strength: 0.5
+    - _Wind_Speed: 0
+    - _Wind_Strength: 0
     m_Colors:
     - _Color: {r: 0.735849, g: 0.45201963, b: 0.024296915, a: 0}
     - _SSS_Color: {r: 1, g: 0.59589833, b: 0, a: 0}

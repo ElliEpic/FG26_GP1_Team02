@@ -48,11 +48,11 @@ Material:
     - _QueueOffset: 0
     - _SSS_Power: 1.63
     - _SSS_Radius: 2.39
-    - _Wind_Speed: 1
-    - _Wind_Strength: 0.5
+    - _Wind_Speed: 0
+    - _Wind_Strength: 0
     m_Colors:
-    - _Color: {r: 0.92156863, g: 0.33485827, b: 0, a: 0}
-    - _SSS_Color: {r: 0.627451, g: 0.14069791, b: 0, a: 0}
+    - _Color: {r: 1, g: 0.47682118, b: 0, a: 0}
+    - _SSS_Color: {r: 1, g: 0.32258067, b: 0, a: 0}
     - _Wind_Direction: {r: 1, g: 0, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

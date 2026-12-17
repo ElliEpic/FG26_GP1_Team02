@@ -3,6 +3,9 @@ using TMPro;
 using UnityEngine;
 using System.Collections.Generic;
 using UnityEngine.EventSystems;
+using System.Collections;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MenuManager : MonoBehaviour
 {
@@ -12,16 +15,33 @@ public class MenuManager : MonoBehaviour
     [SerializeField] TMP_Dropdown graphicsDropdown;
     [SerializeField] private GameObject settingsButton;
     [SerializeField] private GameObject playerButton; 
+    [SerializeField] GameObject mainMenuButton;
     [SerializeField] Canvas playerCountMenu;
+    [SerializeField] private GameObject loadingPanel;
+    [SerializeField] private Slider loadingBar;
+    [SerializeField] private SceneFade sceneFade;
+    
     private List<Resolution> resolutions = new List<Resolution>();
-
+    private AsyncOperation sceneLoad;
+    private bool startingGame;
+    
     void Start()
     {
         ResolutionDropDown();
         resolutionDropDown.onValueChanged.AddListener(SetResolution);
 
+        QualitySettings.SetQualityLevel(PlayerPrefs.GetInt("quality", QualitySettings.GetQualityLevel()), true);
+
         graphicsDropdown.SetValueWithoutNotify(QualitySettings.GetQualityLevel());
         graphicsDropdown.onValueChanged.AddListener(index => QualitySettings.SetQualityLevel(index, true));
+        
+        if (SceneManager.GetActiveScene().name == "MainMenu")
+        {
+            loadingPanel.SetActive(false);
+
+            sceneLoad = SceneManager.LoadSceneAsync(sceneName);
+            sceneLoad.allowSceneActivation = false;
+        }
     }
     
     void ResolutionDropDown()
@@ -76,9 +96,28 @@ public class MenuManager : MonoBehaviour
     
    public void StartGame()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName);
+        //UnityEngine.SceneManagement.SceneManager.LoadScene(sceneName);
+        
+        if (startingGame) return;
+
+        startingGame = true;
+        loadingPanel.SetActive(true);
+        StartCoroutine(ShowLoading());
     } 
-   
+
+    private IEnumerator ShowLoading()
+    {
+        while (sceneLoad.progress < 0.9f)
+        {
+            loadingBar.value = sceneLoad.progress / 0.9f;
+            yield return null;
+        }
+
+        loadingBar.value = 1f;
+        yield return sceneFade.FadeOut();
+        sceneLoad.allowSceneActivation = true;
+        
+    }
 
     public void Settings()
     {
@@ -93,9 +132,13 @@ public class MenuManager : MonoBehaviour
 
     public void Back()
     {
+        mainMenu.gameObject.SetActive(true);
         mainMenu.enabled = true;
         EventSystem.current.SetSelectedGameObject(null);
-        EventSystem.current.SetSelectedGameObject(settingsButton);
+        EventSystem.current.SetSelectedGameObject(mainMenuButton);
+
+        PlayerPrefs.SetInt("quality", QualitySettings.GetQualityLevel());
+        PlayerPrefs.Save();
     }
 
     public void PlayerSelection()

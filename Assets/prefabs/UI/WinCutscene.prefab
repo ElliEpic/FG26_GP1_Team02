@@ -114,6 +114,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4272585993258985520}
   - component: {fileID: 8817194567059720533}
+  - component: {fileID: 4789078820708345623}
   m_Layer: 0
   m_Name: VideoPlayer
   m_TagString: Untagged
@@ -154,7 +155,7 @@ VideoPlayer:
   m_TargetMaterialProperty: <noninit>
   m_RenderMode: 2
   m_AspectRatio: 2
-  m_DataSource: 0
+  m_DataSource: 1
   m_TimeUpdateMode: 2
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
@@ -172,6 +173,19 @@ VideoPlayer:
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
+--- !u!114 &4789078820708345623
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5636976046648693611}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c567f190218dd4e4eb0d135ed6b6ab7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StreamingVideoPlayer
+  videoFileName: Win_Cutscene.mp4
 --- !u!1 &9055681241314700688
 GameObject:
   m_ObjectHideFlags: 0

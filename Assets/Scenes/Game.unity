@@ -436,6 +436,18 @@ PrefabInstance:
       propertyPath: startPoint
       value: 
       objectReference: {fileID: 1148658843}
+    - target: {fileID: 4925415484509540062, guid: 69231164cab74c04fad6342d32fccd13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4925415484509540062, guid: 69231164cab74c04fad6342d32fccd13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: DisableSettings
+      objectReference: {fileID: 0}
+    - target: {fileID: 4925415484509540062, guid: 69231164cab74c04fad6342d32fccd13, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameMenus, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 7485129022002397897, guid: 69231164cab74c04fad6342d32fccd13, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
